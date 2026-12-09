@@ -6,6 +6,7 @@ class Basic{
 		int y=20;
 		System.out.println(x+y);
         System.out.println("rishi");
+		System.out.println("anshika");
 	}
 //_____________________________________________________
 	public  void Comparison()
@@ -14,6 +15,8 @@ class Basic{
 		int g=85;
 		System.out.println(t>g);
         System.out.println("arjun ");
+        System.out.println("arjun rajput ");
+
 
 	}
 
