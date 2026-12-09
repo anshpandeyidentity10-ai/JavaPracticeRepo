@@ -7,6 +7,7 @@ class Basic{
 		System.out.println(x+y);
         System.out.println("rishi");
 		System.out.println("anshika");
+		
 	}
 //_____________________________________________________
 	public  void Comparison()
