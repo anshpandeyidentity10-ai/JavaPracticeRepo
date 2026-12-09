@@ -90,6 +90,7 @@ public void print1toN()
     {
       String x="Ansh Pandey";
       System.out.println(x);
+      System.out.println("pinki i love you");
     }
  //__________________________________________________
     public void getlength()
