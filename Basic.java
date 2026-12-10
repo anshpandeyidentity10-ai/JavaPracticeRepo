@@ -18,7 +18,7 @@ class Basic{
         System.out.println("arjun ");
         System.out.println("arjun rajput ");
         System.out.println("yuvi rajput");
-		system.out.println("yuvi raj ");
+		system.out.println("yuvi       ");
 
 
 	}
